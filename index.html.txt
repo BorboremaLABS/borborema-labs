@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borborema LABS - Impressão 3D</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #222;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: #0f0f0f;
+            padding: 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #00cc66;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00cc66;
+        }
+
+        /* Seção inicial */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)
+            ),
+            url('https://images.unsplash.com/photo-1581091226825-e6b96c772e7a?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 50px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            color: #00ff88;
+        }
+
+        .hero p {
+            font-size: 22px;
+            width: 45%;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #00cc66;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+
+        .btn:hover {
+            background: #00994d;
+        }
+
+        /* Sessões */
+        section {
+            padding: 50px;
+        }
+
+        h3 {
+            color: #00cc66;
+        }
+
+        .servicos {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #f7f7f7;
+            padding: 20px;
+            border-radius: 10px;
+            width: 30%;
+            min-width: 250px;
+            box-shadow: 0 0 10px #00000020;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            transition: 0.2s;
+        }
+
+        /* Rodapé */
+        footer {
+            background: #0f0f0f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Borborema LABS</h1>
+        <nav>
+            <a href="#home">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="hero" id="home">
+        <h2>Impressão 3D com Qualidade Profissional</h2>
+        <p>Na Borborema LABS, transformamos ideias em realidade através da tecnologia de impressão 3D. Produção rápida, eficiente e precisa para o seu projeto.</p>
+        <a href="#contato" class="btn">Fazer orçamento</a>
+    </div>
+
+    <!-- Sobre -->
+    <section id="sobre">
+        <h3>Sobre a Borborema LABS</h3>
+        <p>
+            A Borborema LABS é especializada em **artigos de impressão 3D**, oferecendo soluções personalizadas 
+            para prototipagem, produtos decorativos, peças funcionais e muito mais.  
+            Usamos tecnologia moderna para garantir acabamento impecável e resistência superior.
+        </p>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+        <h3>Nossos Serviços</h3>
+
+        <div class="servicos">
+            <div class="card">
+                <h4>📦 Impressão 3D sob demanda</h4>
+                <p>Enviamos seu modelo 3D e produzimos com alta qualidade e rapidez.</p>
+            </div>
+
+            <div class="card">
+                <h4>🎨 Criação de modelos</h4>
+                <p>Desenvolvimento de modelos 3D personalizados para qualquer projeto.</p>
+            </div>
+
+            <div class="card">
+                <h4>🛠️ Peças funcionais</h4>
+                <p>Fabricação de peças técnicas e componentes para uso real.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <h3>Entre em Contato</h3>
+        <p>Email: <strong>contato@borboremalabs.com</strong></p>
+        <p>WhatsApp: <strong>(XX) XXXXX-XXXX</strong></p>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        © 2025 Borborema LABS — Tecnologia em Impressão 3D
+    </footer>
+
+</body>
+</html>
